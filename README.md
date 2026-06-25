@@ -2,16 +2,23 @@
   <br>
   # <img src="https://img.shields.io/badge/Ar0umian-Project_Vault-ff7eb9?style=for-the-badge&logo=codeforces&logoColor=white" />
   
-  <h3>🌸 Central Showcase & Project Ledger 🌸</h3>
+  <h3>🌸 Central Showcase & Project Ledger / معرض الأعمال المركزي 🌸</h3>
   <p><i>A curated gallery of engineered solutions, automation systems, and digital architecture.</i></p>
   
   <br>
   <img src="https://64.media.tumblr.com/83ea3f9ca08efdc71c080ca36e098a58/tumblr_nzt6m0eJ491u9usf6o1_500.gif" width="450" alt="Cyber Workspace" />
   <br>
   <br>
+  
+  <h3>🌐 Choose System Language / اختر لغة العرض</h3>
+  <p>Click one of the sections below to unfold the full portfolio in your preferred language.</p>
 </div>
 
 ---
+
+<details open>
+<summary><b>🇬🇧 [ENG] Access English Portfolio (Click to expand/collapse)</b></summary>
+<br>
 
 ## 🧰 Project Index (Core Categories)
 
@@ -53,12 +60,62 @@
   <br>
   <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=400&q=80" width="450" style="border-radius: 10px; border: 2px solid #ffffff;" alt="Web Project Preview" />
 
+</details>
+
 ---
 
-## 📈 System Diagnostics
+<details>
+<summary><b>🇸🇦 [ARA] الانتقال إلى معرض الأعمال العربي (اضغط للتوسيع)</b></summary>
+<br>
 
-* **Privacy Directive:** Source code access for proprietary architectures is strictly restricted to maintain operational security and client NDA guidelines. 
-* **Operational Readiness:** Fully functional for architecture design, API development, backend automation, and end-to-end intelligence prototyping.
+## 🧰 فهرس المشاريع (المجالات الأساسية)
+
+<div align="center">
+  <img src="https://img.shields.io/badge/🔮_الذكاء_الاصطناعي_وتعلم_الآلة-نشط-ff7eb9?style=flat-square" />
+  <img src="https://img.shields.io/badge/🤖_أنظمة_الأتمتة_والبوتات-مرفوعة-00ffff?style=flat-square" />
+  <img src="https://img.shields.io/badge/🌐_تطبيقات_الويب_المتكاملة-جاهزة-ffffff?style=flat-square" />
+</div>
+
+---
+
+## 🚀 المشاريع الحالية (استعراض الأنظمة)
+
+### 🔮 1. نظام ذكي لتصنيف الملخصات الطبية
+* **فكرة المشروع:** خط معالجة ذكي يعتمد على تعلم الآلة لتفكيك وتحليل الملخصات الطبية المعقدة، وتصنيفها بناءً على معايير دقيقة وتفاعلات الأدوية، مما يسهل استخراج البيانات آلياً للباحثين.
+* **العتاد البرمجي:** `Python` `Machine Learning` `NLP` `Pandas` `Scikit-Learn`
+* **المخرجات:** حقق النظام دقة تصنيف عالية جداً، وساهم في اختصار وقت فرز البيانات اليدوي بشكل كبير.
+* **العرض المرئي للمشروع:**
+  <br>
+  <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=400&q=80" width="450" style="border-radius: 10px; border: 2px solid #ff7eb9;" alt="ML Project Preview" />
+
+---
+
+### 🤖 2. بوتات الأتمتة المتقدمة للمنصات المتعددة
+* **فكرة المشروع:** برمجية ذكية مخصصة تم بناؤها وتطبيقها عبر شبكات التواصل (Telegram/WhatsApp) للرد الفوري على استفسارات المستخدمين، وتحديث البيانات آلياً وإدارة العمليات الرقمية للمشاريع الناشئة.
+* **العتاد البرمجي:** `Python` `Django / Async Engine` `REST APIs` `Webhooks`
+* **المخرجات:** رفعت كفاءة وسرعة الردود بنسبة تتجاوز 90%، مع قدرة النظام على العمل الذاتي المستمر على مدار الساعة بدون تدخل بشري.
+* **العرض المرئي للمشروع:**
+  <br>
+  <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=400&q=80" width="450" style="border-radius: 10px; border: 2px solid #00ffff;" alt="Automation Project Preview" />
+
+---
+
+### 🌐 3. أنظمة الويب المتكاملة والواجهات البرمجية (APIs)
+* **فكرة المشروع:** بناء الهياكل الخلفية والبرمجيات الخادمة الآمنة مع واجهات تفاعلية للمستخدم، لمعالجة البيانات، تسجيل مؤشرات الأداء، وضمان تجربة تصفح مرنة وسلسة.
+* **العتاد البرمجي:** `JavaScript` `React` `Django` `PostgreSQL` `Git`
+* **المخرجات:** تصميم بنية برمجية مستقرة تركز على حماية البيانات، المسارات النظيفة (Clean Routing)، وسرعة استجابة عالية للواجهات.
+* **العرض المرئي للمشروع:**
+  <br>
+  <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=400&q=80" width="450" style="border-radius: 10px; border: 2px solid #ffffff;" alt="Web Project Preview" />
+
+</details>
+
+---
+
+## 📈 System Diagnostics / محددات النظام
+
+* **Privacy Directive:** Source code access for proprietary architectures is strictly restricted to maintain operational security and client NDA guidelines.
+* **سياسة الخصوصية:** الرمز البرمجي للمشاريع خاص ومحمي بموجب اتفاقيات الحفاظ على سرية البيانات وأمن الأنظمة، ويتم استعراض المخرجات والأفكار فقط.
 
 <br>
 <div align="center">
