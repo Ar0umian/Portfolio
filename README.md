@@ -6,7 +6,7 @@
   <p><i>A curated gallery of engineered solutions, automation systems, and digital architecture.</i></p>
   
   <br>
-  <img src="https://64.media.tumblr.com/83ea3f9ca08efdc71c080ca36e098a58/tumblr_nzt6m0eJ491u9usf6o1_500.gif" width="450" alt="Cyber Workspace" />
+  <img src="https://cdnb.artstation.com/p/assets/images/images/056/428/833/large/aki-aoki-work-desk-source-beta-export.jpg?1669217123" width="450" alt="Cyber Workspace" />
   <br>
   <br>
   
