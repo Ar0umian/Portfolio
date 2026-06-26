@@ -84,7 +84,7 @@
 
 * **العرض المرئي للمشروع:**
   <br>
-  <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=400&q=80" width="450" style="border-radius: 10px; border: 2px solid #00ffff;" alt="Pharmacare+ Project Preview" />
+  <img src="https://github.com/Ar0umian/demo/blob/443d0ffb5594db64a8dfbf68127e4c41207ca8cf/Pharmcare%2B%20demo.gif" style="border-radius: 10px; border: 2px solid #00ffff;" alt="Pharmacare+ Project Preview" />
 
 </details>
 
