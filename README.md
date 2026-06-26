@@ -47,7 +47,7 @@
 
 * **Visual Interface Showcase:**
   <br>
-  <img src="[https://github.com/Ar0umian/demo/blob/443d0ffb5594db64a8dfbf68127e4c41207ca8cf/Pharmcare%2B%20demo.gif" width="450" style="border-radius: 10px; border: 2px solid #ff7eb9;](https://github.com/Ar0umian/demo/blob/443d0ffb5594db64a8dfbf68127e4c41207ca8cf/Pharmcare%2B%20demo.gif)" alt="Pharmacare+ Project Preview" />
+  <img src="https://github.com/Ar0umian/demo/blob/443d0ffb5594db64a8dfbf68127e4c41207ca8cf/Pharmcare%2B%20demo.gif" alt="Pharmacare+ Project Preview" />
 
 </details>
 
@@ -84,7 +84,7 @@
 
 * **العرض المرئي للمشروع:**
   <br>
-  <img src="[https://github.com/Ar0umian/demo/blob/443d0ffb5594db64a8dfbf68127e4c41207ca8cf/Pharmcare%2B%20demo.gif" width="450" style="border-radius: 10px; border: 2px solid #ff7eb9;](https://github.com/Ar0umian/demo/blob/443d0ffb5594db64a8dfbf68127e4c41207ca8cf/Pharmcare%2B%20demo.gif)" alt="Pharmacare+ Project Preview" />
+  <img src="https://github.com/Ar0umian/demo/blob/443d0ffb5594db64a8dfbf68127e4c41207ca8cf/Pharmcare%2B%20demo.gif" alt="Pharmacare+ Project Preview" />
 
 </details>
 
