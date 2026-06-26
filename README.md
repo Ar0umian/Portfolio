@@ -24,41 +24,30 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/🔮_AI_&_Machine_Learning-Active-ff7eb9?style=flat-square" />
-  <img src="https://img.shields.io/badge/🤖_Automation_&_Bots-Deployed-00ffff?style=flat-square" />
+  <img src="https://img.shields.io/badge/🩺_Healthcare_Systems-Deployed-00ffff?style=flat-square" />
   <img src="https://img.shields.io/badge/🌐_Web_Applications-Production-ffffff?style=flat-square" />
 </div>
 
 ---
 
-## 🚀 Featured Deployments (The Gallery)
+## 🚀 Featured Deployment (The Gallery)
 
-### 🔮 1. Intelligent Medical Abstract Classifier
-* **The Concept:** An AI-driven classification pipeline designed to parse, analyze, and categorize complex medical abstracts based on distinct drug-to-drug interactions and criteria. It automates information extraction for researchers.
-* **The Tech Stack:** `Python` `Machine Learning` `NLP` `Pandas` `Scikit-Learn`
-* **The Outcome:** Successfully reached a high classification accuracy milestone, accelerating data-sorting routines significantly.
+### 🔮 1. Pharmacare+ — Intelligent Drug Interaction Detection System
+
+> **The Flagship Graduation Project**
+
+* **The Concept:**  
+  An intelligent system designed to enhance patient safety and healthcare efficiency by accurately detecting potential drug-drug interactions. The platform fetches thousands of medical articles from **PubMed**, applies semantic classification using Natural Language Processing (NLP), and predicts interaction severity levels via a trained **Logistic Regression** model.
+
+* **The Tech Stack:**  
+  `Python` `Flask` `Scikit-Learn` `Pandas` `Joblib` `Biopython` `Imbalanced-Learn`
+
+* **The Outcome:**  
+  Successfully developed a fully functional web application with a responsive interface, real-time drug name auto-suggestions, and precise severity-level predictions — streamlining the drug safety assessment process for healthcare professionals.
+
 * **Visual Interface Showcase:**
   <br>
-  <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=400&q=80" width="450" style="border-radius: 10px; border: 2px solid #ff7eb9;" alt="ML Project Preview" />
-
----
-
-### 🤖 2. Advanced Multi-Platform Automation Bots
-* **The Concept:** Custom-built automated agent frameworks deployed across communication networks (Telegram/WhatsApp) to handle real-time user inquiries, execute script updates, and streamline digital operational tasks for minor ecosystems.
-* **The Tech Stack:** `Python` `Django / Async Engine` `REST APIs` `Webhooks`
-* **The Outcome:** Boosted customer response rate efficiency by over 90%, allowing fully independent, continuous operation without manual supervision.
-* **Visual Interface Showcase:**
-  <br>
-  <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=400&q=80" width="450" style="border-radius: 10px; border: 2px solid #00ffff;" alt="Automation Project Preview" />
-
----
-
-### 🌐 3. Full-Stack Web Systems & APIs
-* **The Concept:** Secure, robust server-side structures and interactive client web components built to handle secure database entries, custom metrics logging, and smooth user journeys.
-* **The Tech Stack:** `JavaScript` `React` `Django` `PostgreSQL` `Git`
-* **The Outcome:** Implemented stable architectures emphasizing seamless data integrity, clean routing, and high UI responsivity.
-* **Visual Interface Showcase:**
-  <br>
-  <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=400&q=80" width="450" style="border-radius: 10px; border: 2px solid #ffffff;" alt="Web Project Preview" />
+  <img src="https://github.com/Ar0umian/demo/blob/443d0ffb5594db64a8dfbf68127e4c41207ca8cf/Pharmcare%2B%20demo.gif" width="450" style="border-radius: 10px; border: 2px solid #ff7eb9;" alt="Pharmacare+ Project Preview" />
 
 </details>
 
@@ -72,41 +61,30 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/🔮_الذكاء_الاصطناعي_وتعلم_الآلة-نشط-ff7eb9?style=flat-square" />
-  <img src="https://img.shields.io/badge/🤖_أنظمة_الأتمتة_والبوتات-مرفوعة-00ffff?style=flat-square" />
+  <img src="https://img.shields.io/badge/🩺_أنظمة_الرعاية_الصحية-مرفوعة-00ffff?style=flat-square" />
   <img src="https://img.shields.io/badge/🌐_تطبيقات_الويب_المتكاملة-جاهزة-ffffff?style=flat-square" />
 </div>
 
 ---
 
-## 🚀 المشاريع الحالية (استعراض الأنظمة)
+## 🚀 المشروع الحالي (استعراض النظام)
 
-### 🔮 1. نظام ذكي لتصنيف الملخصات الطبية
-* **فكرة المشروع:** خط معالجة ذكي يعتمد على تعلم الآلة لتفكيك وتحليل الملخصات الطبية المعقدة، وتصنيفها بناءً على معايير دقيقة وتفاعلات الأدوية، مما يسهل استخراج البيانات آلياً للباحثين.
-* **العتاد البرمجي:** `Python` `Machine Learning` `NLP` `Pandas` `Scikit-Learn`
-* **المخرجات:** حقق النظام دقة تصنيف عالية جداً، وساهم في اختصار وقت فرز البيانات اليدوي بشكل كبير.
+### 🔮 1. Pharmacare+ — نظام ذكي لاستكشاف التداخلات الدوائية
+
+> **مشروع التخرج الرئيسي**
+
+* **فكرة المشروع:**  
+  نظام ذكي يهدف إلى تعزيز سلامة المرضى والارتقاء بكفاءة الرعاية الصحية من خلال استكشاف التداخلات الدوائية بدقة عالية. يقوم النظام بجلب آلاف المقالات الطبية من **PubMed**، وتطبيق تصنيف دلالي باستخدام تقنيات معالجة اللغة الطبيعية (NLP)، ثم تدريب نموذج **Logistic Regression** للتنبؤ بمستوى خطورة التفاعل.
+
+* **العتاد البرمجي:**  
+  `Python` `Flask` `Scikit-Learn` `Pandas` `Joblib` `Biopython` `Imbalanced-Learn`
+
+* **المخرجات:**  
+  تم تطوير تطبيق ويب متكامل بواجهة تفاعلية سلسة، مع ميزة الاقتراحات التلقائية لأسماء الأدوية، وتصنيف دقيق لمستويات الخطورة — مما يسهل عملية تقييم سلامة الأدوية للممارسين الصحيين.
+
 * **العرض المرئي للمشروع:**
   <br>
-  <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=400&q=80" width="450" style="border-radius: 10px; border: 2px solid #ff7eb9;" alt="ML Project Preview" />
-
----
-
-### 🤖 2. بوتات الأتمتة المتقدمة للمنصات المتعددة
-* **فكرة المشروع:** برمجية ذكية مخصصة تم بناؤها وتطبيقها عبر شبكات التواصل (Telegram/WhatsApp) للرد الفوري على استفسارات المستخدمين، وتحديث البيانات آلياً وإدارة العمليات الرقمية للمشاريع الناشئة.
-* **العتاد البرمجي:** `Python` `Django / Async Engine` `REST APIs` `Webhooks`
-* **المخرجات:** رفعت كفاءة وسرعة الردود بنسبة تتجاوز 90%، مع قدرة النظام على العمل الذاتي المستمر على مدار الساعة بدون تدخل بشري.
-* **العرض المرئي للمشروع:**
-  <br>
-  <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=400&q=80" width="450" style="border-radius: 10px; border: 2px solid #00ffff;" alt="Automation Project Preview" />
-
----
-
-### 🌐 3. أنظمة الويب المتكاملة والواجهات البرمجية (APIs)
-* **فكرة المشروع:** بناء الهياكل الخلفية والبرمجيات الخادمة الآمنة مع واجهات تفاعلية للمستخدم، لمعالجة البيانات، تسجيل مؤشرات الأداء، وضمان تجربة تصفح مرنة وسلسة.
-* **العتاد البرمجي:** `JavaScript` `React` `Django` `PostgreSQL` `Git`
-* **المخرجات:** تصميم بنية برمجية مستقرة تركز على حماية البيانات، المسارات النظيفة (Clean Routing)، وسرعة استجابة عالية للواجهات.
-* **العرض المرئي للمشروع:**
-  <br>
-  <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=400&q=80" width="450" style="border-radius: 10px; border: 2px solid #ffffff;" alt="Web Project Preview" />
+  <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=400&q=80" width="450" style="border-radius: 10px; border: 2px solid #00ffff;" alt="Pharmacare+ Project Preview" />
 
 </details>
 
@@ -114,8 +92,11 @@
 
 ## 📈 System Diagnostics / محددات النظام
 
-* **Privacy Directive:** Source code access for proprietary architectures is strictly restricted to maintain operational security and client NDA guidelines.
-* **سياسة الخصوصية:** الرمز البرمجي للمشاريع خاص ومحمي بموجب اتفاقيات الحفاظ على سرية البيانات وأمن الأنظمة، ويتم استعراض المخرجات والأفكار فقط.
+* **Privacy Directive:**  
+  Source code access for proprietary architectures is strictly restricted to maintain operational security and client NDA guidelines.
+
+* **سياسة الخصوصية:**  
+  الرمز البرمجي للمشاريع خاص ومحمي بموجب اتفاقيات الحفاظ على سرية البيانات وأمن الأنظمة، ويتم استعراض المخرجات والأفكار فقط.
 
 <br>
 <div align="center">
