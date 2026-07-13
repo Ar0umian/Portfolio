@@ -65,8 +65,6 @@
   <img src="https://img.shields.io/badge/🌐_تطبيقات_الويب_المتكاملة-جاهزة-ffffff?style=flat-square" />
 </div>
 
-هذا كيف؟
-المشكلة فيه
 
 ---
 
