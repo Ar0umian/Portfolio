@@ -60,10 +60,13 @@
 ## 🧰 فهرس المشاريع (المجالات الأساسية)
 
 <div align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%94%AE%20%EF%BA%8D%EF%BB%9F%EF%BB%AE%EF%BB%A3%EF%BA%8E%EF%BA%95%20%EF%BA%8D%EF%BB%9F%EF%BA%AE%EF%BB%93%EF%BB%A4%EF%BB%B0%20%EF%BB%B0%20%EF%BB%A5%EF%BA%AE%EF%BB%93%EF%BB%AE%EF%BB%8B%EF%BA%94-%EF%BB%A6%EF%BA%AC%EF%BB%B4%EF%BA%A4-ff7eb9?style=flat-square"/>
-  <img src="https://img.shields.io/badge/%F0%9F%AA%BA%20%EF%BA%8D%EF%BB%A7%EF%BB%B8%EF%BB%A4%EF%BA%94%20%EF%BA%8D%EF%BB%9F%EF%BA%AE%EF%BA%B7%EF%BA%8E%EF%BB%B2%EF%BA%94%20%EF%BA%8D%EF%BB%9F%EF%BA%B5%EF%BA%AD%EF%BB%B0%EF%BA%94-%EF%BB%A5%EF%BA%AE%EF%BB%95%EF%BB%AE%EF%BA%94-00ffff?style=flat-square"/>
-  <img src="https://img.shields.io/badge/%F0%9F%8C%90%20%EF%BA%97%EF%BB%B4%EF%Filling%EF%BB%A8%EF%BA%8E%EF%BA%95%20%EF%BA%8D%EF%BB%9F%EF%BB%AE%EF%BB%B2%EF%BA%A8%20%EF%BA%8D%EF%BB%9F%EF%BB%A4%EF%BA%94%EF%BB%A9%EF%BA%8E%EF%BB%B3%EF%BB%A4%EF%BA%94-%EF%BA%AC%EF%BA%8E%EF%BB%AB%EF%BA%B0%EF%BA%94-ffffff?style=flat-square"/>
+  <img src="https://img.shields.io/badge/🔮_الذكاء_الاصطناعي_وتعلم_الآلة-نشط-ff7eb9?style=flat-square" />
+  <img src="https://img.shields.io/badge/🩺_أنظمة_الرعاية_الصحية-مرفوعة-00ffff?style=flat-square" />
+  <img src="https://img.shields.io/badge/🌐_تطبيقات_الويب_المتكاملة-جاهزة-ffffff?style=flat-square" />
 </div>
+
+هذا كيف؟
+المشكلة فيه
 
 ---
 
