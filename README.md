@@ -44,6 +44,7 @@
 * **Visual Interface Showcase:**
   <br>
   <img src="https://github.com/Ar0umian/demo/blob/443d0ffb5594db64a8dfbf68127e4c41207ca8cf/Pharmcare%2B%20demo.gif" alt="Pharmacare+ Project Preview" />
+* **Repository Link:** [👉 Explore GitHub Repository](https://github.com/Ar0umian/pharmcare-plus/tree/main)
 
 ---
 
