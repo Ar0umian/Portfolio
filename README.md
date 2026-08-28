@@ -26,6 +26,7 @@
   <img src="https://img.shields.io/badge/🔮_AI_&_Machine_Learning-Active-ff7eb9?style=flat-square" />
   <img src="https://img.shields.io/badge/🩺_Healthcare_Systems-Deployed-00ffff?style=flat-square" />
   <img src="https://img.shields.io/badge/⚙️_Process_Automation-Active-ff7eb9?style=flat-square" />
+  <img src="https://img.shields.io/badge/💳_Payment_&_Monetization-Integrated-ff7eb9?style=flat-square" />
   <img src="https://img.shields.io/badge/💬_Conversational_AI-Deployed-ff7eb9?style=flat-square" />
   <img src="https://img.shields.io/badge/🌐_Web_Applications-Production-ffffff?style=flat-square" />
 </div>
@@ -64,7 +65,19 @@
 
 ---
 
-### ✍️ 4. My Arabic Signature — Digital Signature Generator
+### 📄 4. AI Content Summarizer & Monetization API — Smart DeepSeek Engine
+> **AI-Powered Text Summarization & Secure Stripe Checkout**
+
+* **The Concept:** An intelligent content processing platform powered by **DeepSeek AI** that dynamically structures text summaries based on user length preferences. It integrates an automated monetization pipeline using **Stripe Checkout Sessions** and **Webhooks** to verify payments securely before delivering processed outputs.
+* **The Tech Stack:** `FastAPI` `Python` `DeepSeek API` `Stripe SDK` `Pydantic` `Uvicorn`
+* **Repository Link:** [👉 Explore GitHub Repository](https://github.com/Ar0umian/bot-content-summarizer)
+* **Visual Interface Showcase:**
+  <br>
+  <img src="https://github.com/Ar0umian/demo/blob/main/bot-content-summarizer.gif" alt="AI Content Summarizer Project Preview" />
+
+---
+
+### ✍️ 5. My Arabic Signature — Digital Signature Generator
 > **Calligraphy & Digital Artistry Web App**
 
 * **The Concept:** A specialized web platform tailored for crafting elegant digital signatures, merging traditional Arabic artistic aesthetics with modern web technologies. It empowers users to generate, preview, and download custom digital signatures instantly for professional and personal branding.
@@ -88,6 +101,7 @@
   <img src="https://img.shields.io/badge/🔮_الذكاء_الاصطناعي_وتعلم_الآلة-نشط-ff7eb9?style=flat-square" />
   <img src="https://img.shields.io/badge/🩺_أنظمة_الرعاية_الصحية-مرفوعة-00ffff?style=flat-square" />
   <img src="https://img.shields.io/badge/⚙️_أتمتة_العمليات-نشط-ff7eb9?style=flat-square" />
+  <img src="https://img.shields.io/badge/💳_المدفوعات_والبوابات_الرقمية-مفعلة-ff7eb9?style=flat-square" />
   <img src="https://img.shields.io/badge/💬_أنظمة_المحادثة_الذكية-نشط-ff7eb9?style=flat-square" />
   <img src="https://img.shields.io/badge/🌐_تطبيقات_الويب_المتكاملة-جاهزة-ffffff?style=flat-square" />
 </div>
@@ -126,7 +140,19 @@
 
 ---
 
-### ✍️ 4. منصة التوقيع العربي — مولد التواقيع الرقمية
+### 📄 4. نظام تلخيص المحتوى والمدفوعات (AI Content Summarizer)
+> **خدمة تلخيص ذكية مدعومة بنموذج DeepSeek وبوابة الدفع الآمنة Stripe**
+
+* **فكرة المشروع:** منصة ذكية لتلخيص النصوص والمحتوى بالاعتماد على نموذج **DeepSeek AI** مع إمكانية التحكم في مستوى التفصيل وطول الملخص. يدمج النظام آلية دفع إلكتروني متكاملة عبر **Stripe Checkout** ونظام **Webhooks** للتحقق من المدفوعات وتأكيد العمليات برمجياً قبل إتاحة النتيجة للمستخدم.
+* **العتاد البرمجي:** `FastAPI` `Python` `DeepSeek API` `Stripe SDK` `Pydantic` `Uvicorn`
+* **رابط المستودع:** [👉 استعراض مستودع GitHub](https://github.com/Ar0umian/bot-content-summarizer)
+* **العرض المرئي للمشروع:**
+  <br>
+  <img src="https://github.com/Ar0umian/demo/blob/main/bot-content-summarizer.gif" alt="AI Content Summarizer Project Preview" />
+
+---
+
+### ✍️ 5. منصة التوقيع العربي — مولد التواقيع الرقمية
 > **تطبيق ويب للفنون الخطية والتوثيق الرقمي**
 
 * **فكرة المشروع:** منصة ويب متخصصة مصممة لتصميم وتوليد تواقيع رقمية أنيقة، تمزج بين جماليات الخط العربي التقليدي وتقنيات الويب الحديثة. تتيح للمستخدمين إنشاء ومعاينة وتحميل تواقيع رقمية مخصصة فورياً للاستخدام المهني والشخصي.
